@@ -65,5 +65,16 @@
     "hooks": {
       "pre-commit": "pretty-quick --staged --pattern \"**/*.*(js|jsx|ts|tsx)\""
     }
+  },
+  "resolutions": {
+    "semver-regex": "^3.1.4",
+    "codemirror": "^5.65.0",
+    "flatted": "^3.4.2",
+    "marked": "^4.0.10",
+    "postcss": "^8.5.23",
+    "sanitize-html": "^2.18.2",
+    "tmp": "^0.2.6",
+    "url-parse": "^1.5.10",
+    "domutils": "^4.1.0"
   }
 }
